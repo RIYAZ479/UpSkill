@@ -13,6 +13,7 @@
 | [0496-next-greater-element-i](https://github.com/RIYAZ479/UpSkill/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/RIYAZ479/UpSkill/tree/main/0506-relative-ranks/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/RIYAZ479/UpSkill/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/RIYAZ479/UpSkill/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/RIYAZ479/UpSkill/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/RIYAZ479/UpSkill/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -113,6 +114,7 @@
 | ------- | ------- |
 | [0162-find-peak-element](https://github.com/RIYAZ479/UpSkill/tree/main/0162-find-peak-element/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/RIYAZ479/UpSkill/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/RIYAZ479/UpSkill/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RIYAZ479/UpSkill/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
