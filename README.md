@@ -85,6 +85,7 @@
 | [0551-student-attendance-record-i](https://github.com/RIYAZ479/UpSkill/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/RIYAZ479/UpSkill/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RIYAZ479/UpSkill/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
