@@ -87,6 +87,7 @@
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RIYAZ479/UpSkill/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RIYAZ479/UpSkill/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -95,12 +96,14 @@
 | [0387-first-unique-character-in-a-string](https://github.com/RIYAZ479/UpSkill/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/RIYAZ479/UpSkill/tree/main/0496-next-greater-element-i/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RIYAZ479/UpSkill/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/RIYAZ479/UpSkill/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,6 +123,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/RIYAZ479/UpSkill/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
