@@ -16,6 +16,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/RIYAZ479/UpSkill/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/RIYAZ479/UpSkill/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/RIYAZ479/UpSkill/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/RIYAZ479/UpSkill/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
@@ -66,6 +67,7 @@
 | [0164-maximum-gap](https://github.com/RIYAZ479/UpSkill/tree/main/0164-maximum-gap/) | Medium |
 | [0506-relative-ranks](https://github.com/RIYAZ479/UpSkill/tree/main/0506-relative-ranks/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/RIYAZ479/UpSkill/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RIYAZ479/UpSkill/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RIYAZ479/UpSkill/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -78,6 +80,7 @@
 | [0344-reverse-string](https://github.com/RIYAZ479/UpSkill/tree/main/0344-reverse-string/) | Easy |
 | [0392-is-subsequence](https://github.com/RIYAZ479/UpSkill/tree/main/0392-is-subsequence/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/RIYAZ479/UpSkill/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
