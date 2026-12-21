@@ -17,6 +17,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/RIYAZ479/UpSkill/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/RIYAZ479/UpSkill/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/RIYAZ479/UpSkill/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/RIYAZ479/UpSkill/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
@@ -36,6 +37,7 @@
 | [0007-reverse-integer](https://github.com/RIYAZ479/UpSkill/tree/main/0007-reverse-integer/) | Medium |
 | [0509-fibonacci-number](https://github.com/RIYAZ479/UpSkill/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/RIYAZ479/UpSkill/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/RIYAZ479/UpSkill/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RIYAZ479/UpSkill/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RIYAZ479/UpSkill/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
