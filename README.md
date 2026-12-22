@@ -60,6 +60,7 @@
 | ------- | ------- |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RIYAZ479/UpSkill/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -72,6 +73,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RIYAZ479/UpSkill/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RIYAZ479/UpSkill/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -98,6 +100,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RIYAZ479/UpSkill/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/RIYAZ479/UpSkill/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RIYAZ479/UpSkill/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
@@ -109,12 +112,14 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RIYAZ479/UpSkill/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/RIYAZ479/UpSkill/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
