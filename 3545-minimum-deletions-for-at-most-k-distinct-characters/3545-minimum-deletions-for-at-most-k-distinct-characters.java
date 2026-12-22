@@ -11,8 +11,6 @@ class Solution {
         }
         if(set.size()==k || set.size()<k){
             return 0;
-        }else if(set.size()==s.length()){
-            return set.size()-k;
         }else if(set.size()>k){
    for(int p = 0; p < set.size() - k; p++) {
     int min = Collections.min(map.values());
