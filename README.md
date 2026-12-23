@@ -19,6 +19,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/RIYAZ479/UpSkill/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/RIYAZ479/UpSkill/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/RIYAZ479/UpSkill/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RIYAZ479/UpSkill/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
@@ -72,6 +73,7 @@
 | [0506-relative-ranks](https://github.com/RIYAZ479/UpSkill/tree/main/0506-relative-ranks/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/RIYAZ479/UpSkill/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RIYAZ479/UpSkill/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -202,6 +204,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0506-relative-ranks](https://github.com/RIYAZ479/UpSkill/tree/main/0506-relative-ranks/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
