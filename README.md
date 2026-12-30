@@ -23,6 +23,7 @@
 | [1732-find-the-highest-altitude](https://github.com/RIYAZ479/UpSkill/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/RIYAZ479/UpSkill/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RIYAZ479/UpSkill/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RIYAZ479/UpSkill/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RIYAZ479/UpSkill/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -103,6 +104,7 @@
 | [0551-student-attendance-record-i](https://github.com/RIYAZ479/UpSkill/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RIYAZ479/UpSkill/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -115,6 +117,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/RIYAZ479/UpSkill/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/RIYAZ479/UpSkill/tree/main/0496-next-greater-element-i/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RIYAZ479/UpSkill/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -124,6 +127,7 @@
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/RIYAZ479/UpSkill/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RIYAZ479/UpSkill/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RIYAZ479/UpSkill/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/RIYAZ479/UpSkill/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RIYAZ479/UpSkill/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Binary Indexed Tree
