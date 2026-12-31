@@ -32,6 +32,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RIYAZ479/UpSkill/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/RIYAZ479/UpSkill/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/RIYAZ479/UpSkill/tree/main/3861-minimum-capacity-box/) | Easy |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +95,7 @@
 | [0942-di-string-match](https://github.com/RIYAZ479/UpSkill/tree/main/0942-di-string-match/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/RIYAZ479/UpSkill/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/RIYAZ479/UpSkill/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
